@@ -1,0 +1,21 @@
+name: 申请加入 Mambaroll
+description: 提交加入 Mambaroll GitHub 组织的申请
+title: "[加入申请]"
+body:
+  - type: markdown
+    attributes:
+      value: 申请内容会以公开 Issue 发布，请填写你愿意公开的名字或称呼。
+  - type: input
+    id: display-name
+    attributes:
+      label: 名字
+      description: 可以填写名字或称呼。
+    validations:
+      required: true
+  - type: input
+    id: github-username
+    attributes:
+      label: GitHub 用户名
+      description: 请填写提交申请所用账号的用户名。
+    validations:
+      required: true
