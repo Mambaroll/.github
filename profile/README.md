@@ -8,4 +8,4 @@
 
 ## 申请加入组织
 
-在[团队管理仓库](https://github.com/Mambaroll/team-management)查看流程，或直接[提交加入申请](https://github.com/Mambaroll/team-management/issues/new?template=join-organization.yml)。
+[使用 GitHub 登录并提交入组申请](https://mambaroll-membership.maotx0930.chatgpt.site)。真实姓名和加入原因仅供组织管理员审核。通过后，请在 GitHub 接受组织邀请。
