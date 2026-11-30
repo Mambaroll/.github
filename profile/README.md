@@ -8,6 +8,4 @@
 
 ## 申请加入组织
 
-[提交加入申请](https://github.com/Mambaroll/.github/issues/new?template=join-organization.yml)，填上名字或称呼，以及你的 GitHub 用户名。申请会以公开 Issue 发布。
-
-组织管理员审核通过后会发送 GitHub 邀请。接受邀请即可加入 Mambaroll。
+在[团队管理仓库](https://github.com/Mambaroll/team-management)查看流程，或直接[提交加入申请](https://github.com/Mambaroll/team-management/issues/new?template=join-organization.yml)。
